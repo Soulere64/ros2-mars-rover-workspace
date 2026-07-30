@@ -1,0 +1,36 @@
+<?xml version="1.0"?>
+
+<?xml-model
+  href="http://download.ros.org/schema/package_format3.xsd"
+  schematypens="http://www.w3.org/2001/XMLSchema"?>
+
+<package format="3">
+  <name>my_action_client</name>
+  <version>0.0.0</version>
+
+  <description>
+    ROS 2 action clients for sending GoToPose navigation goals.
+  </description>
+
+  <maintainer email="user@todo.todo">user</maintainer>
+
+  <license>TODO: License declaration</license>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+
+  <depend>rclcpp</depend>
+  <depend>rclcpp_action</depend>
+
+  <!-- Used by example62 -->
+  <depend>leo_description</depend>
+
+  <!-- Used by example65 -->
+  <depend>custom_interfaces</depend>
+
+  <test_depend>ament_lint_auto</test_depend>
+  <test_depend>ament_lint_common</test_depend>
+
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>
